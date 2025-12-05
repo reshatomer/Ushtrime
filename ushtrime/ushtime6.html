@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: green;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="task">
+    <h2>Detyra 1</h2>
+    <p>Shfaq emrin dhe moshen e perdoruesit</p>
+    <button onclick="detyra1()">Filloj detyra 1</button>
+
+    </div>
+    <!-- detyra 2-->
+
+    <div class="task">
+        <h2>Detyra 2</h2>
+        <p>Llogarit shumen e dy numrave</p>
+        <button onclick="detyra2()">Filloj detyra 2</button>
+    </div>
+
+    <!-- detyra 3-->
+     <div class="task">
+        <h2>Detyra 3</h2>
+        
+     <p>Kontrollo nese numri eshte tek apo cift </p>
+     <button onclick="detyra3()">Filloj detyra 3</button>
+
+     </div>
+     <!-- detyra 4-->
+      <div class="task">
+        <h2>Detyra 4</h2>
+        <p>Bashko dy fjale ne nje fjali</p>
+        <button onclick="detyra4()">Filloj detyra 4</button>
+      </div>
+      <!-- detyra 5-->
+      <div class="task">
+        <h2>Detyra 5</h2>
+        <button onclick="detyra5()">Perserit fjalen</button>
+        </div>
+        <!-- detyra 6-->
+        <div class="task">
+        <h2>Detyra 6</h2>
+        <button onclick="detyra6()">cfar hngre per mengjes?</button>
+         </div>
+           
+<script>
+function detyra1(){
+    let emri = prompt("Shkruaj emrin tuaj");
+    let mosha = prompt("Shkruaj moshen tuaj");
+    alert("Pershendetje "+emri+"ti je "+mosha+"vjec");
+}    
+function detyra2(){
+    let numri1 = parseInt(prompt("Shkruaj numrin e pare :"));
+    let numri2 = parseInt(prompt("Shkruaj numrin e dyte :"));
+    alert("Shuma e dy numrave eshte: " + (numri1 + numri2));
+}
+function detyra3(){
+    let n = parseInt(prompt("Shkrua nje numer"));
+    alert(n % 2 === 0? n+"eshte cift": n +"seshte tek");
+
+}
+function detyra4(){
+    let fjala1 = prompt("Shkruaj nbje numer");
+    let fjala2 = prompt("Shkuraj fjalen e dyte");
+    alert("Fjala e bashkuar eshte:"+fjala1+" "+fjala2);
+
+}
+function detyra5(){
+    let Fjala1 = prompt ("Shkraj nje fjale");
+    let Fjala2 = prompt("Shkraj serisht nje fjale ");
+    alert("Fjala e e perseritur eshte:"+Fjala1+" "+Fjala2);
+
+}
+function detyra6(){
+    let ushqimi = prompt("cfare hengre per mengjes?");
+    let pija = prompt("cfare pive per mengjes?");
+    alert("Ti hengre "+ushqimi+" dhe pive "+pija+" per mengjes.");
+}
+</script>
+</body>
+</html>
