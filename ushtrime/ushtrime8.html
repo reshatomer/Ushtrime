@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ushtrimet JS</title>
+</head>
+<body>
+
+    
+    <p id="paragrafi1">Teksti i vjetër</p>
+
+    
+    <button id="butoni1">Kliko</button>
+
+    
+    <div id="divi1" style="width:150px; height:70px; margin-top:10px;">
+        Ky është div-i.
+    </div>
+
+    
+    <h2>Teksti i parë</h2>
+    <h2>Teksti i dytë</h2>
+    <h2>Teksti i tretë</h2>
+
+    
+    <p class="greenText">Paragraf 1</p>
+    <p class="greenText">Paragraf 2</p>
+    <p class="greenText">Paragraf 3</p>
+
+    
+    <p class="countMe">P1</p>
+    <p class="countMe">P2</p>
+    <p class="countMe">P3</p>
+    <p id="rezultatiCount"></p>
+
+    
+    <ul>
+        <li class="item">Element 1</li>
+        <li class="item">Element 2</li>
+        <li class="item">Element 3</li>
+        <li class="item">Element 4</li>
+    </ul>
+
+    <script>
+        
+        document.getElementById("paragrafi1").textContent = "Përshëndetje, studentë!";
+
+        
+        document.getElementById("butoni1").style.backgroundColor = "red";
+
+        
+        document.getElementById("divi1").style.border = "3px solid blue";
+
+        
+        document.querySelector("h2").textContent = "Titulli i modifikuar";
+
+        
+        let paragrafet = document.getElementsByClassName("greenText");
+        for (let p of paragrafet) {
+            p.style.color = "green";
+        }
+
+        
+        let nr = document.getElementsByClassName("countMe").length;
+        document.getElementById("rezultatiCount").textContent = 
+            "Numri total i paragrafëve: " + nr;
+
+        
+        let lista = document.getElementsByClassName("item");
+        let ngjyrat = ["red", "blue", "green", "purple", "orange", "brown"];
+
+        for (let i = 0; i < lista.length; i++) {
+            lista[i].style.color = ngjyrat[i % ngjyrat.length];
+        }
+    </script>
+
+</body>
+</html>
