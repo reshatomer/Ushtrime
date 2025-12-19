@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+<body>
+<img id="s" src="google-logo-img.png" width="600">
+<br>
+<button onclick="p()">Prev</button>
+<button onclick="n()">Next</button>
+
+<script>
+var a=[
+'google-logo-img.png',
+'photo2.png',
+'photo3.png',
+'photo4.png'
+];
+var i=0;
+function show(){ document.getElementById('s').src=a[i]; }
+function n(){ i=(i+1)%a.length; show(); }
+function p(){ i=(i-1+a.length)%a.length; show(); }
+show();
+</script>
+</body>
+</html>
